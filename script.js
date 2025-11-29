@@ -57,3 +57,4 @@ window.addEventListener("scroll", () => {
         lastScrollChange = window.scrollY;
     }
 });
+console.log("Perubahan berhasil di-commit!");
